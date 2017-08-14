@@ -2,7 +2,7 @@ Welcome to the MicroServiceFoundry wiki!
 
 MicroServiceFounry is a declarative private elastic services using NodeJS and Jenkins to support Micro-Service Provisioning Architecture.
 
-Using a micro service definition language in json format, a commit to a Branch within the Repository will execute a Jenkins Build Pipeline that will deploy multiple services during the post build task process and invoke a PM2 (Advanced Node Process Manager) start/restart where you can access a REST endpoint on demand.
+Using a micro service definition language (msdl) in json format, a commit to a Branch within the Repository will execute a Jenkins Build Pipeline that will deploy multiple services during the post build task process and invoke a PM2 (Advanced Node Process Manager) start/restart where you can access a REST endpoint on demand.
 
 Candidate Architectures could leverage the msdl for on demand elastic private micro services where the life cycle is synchronized only to the application session where the service call is bound only to the particular begin point for private security access without the use of tokens.
 
