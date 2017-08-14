@@ -56,4 +56,6 @@ The following are simple examples of micro-services where each commit to a branc
 
 **Jenkins Build Pipelines**
 
-![](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/Jenkins.png)
+![Jenkins Dashboard](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/Jenkins.png)
+
+![Jenkins Build Console Log](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/build.png)
