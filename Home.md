@@ -6,3 +6,5 @@ Using a micro service definition language (msdl) in json format, a commit to a F
 
 Candidate Architectures could leverage the msdl for on demand elastic private micro services where the life cycle is synchronized only to the application session service call that is bound only to the particular begin point for private security access without the use of tokens.
 
+Each Foundry branch will have its own source code repository separate from the Foundry Repository to separately test and develop the micro service definition language file.
+
