@@ -52,3 +52,6 @@ Each Foundry branch will have its own source code repository separate from the F
 1. http://52.14.104.9:9101
 2. http://52.14.104.9:9002
 
+**Jenkins Build Pipelines**
+
+![](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/Jenkins.png)
