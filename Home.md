@@ -8,3 +8,13 @@ Candidate Architectures could leverage the msdl for on demand elastic private mi
 
 Each Foundry branch will have its own source code repository separate from the Foundry Repository to separately test and develop the micro service definition language file.
 
+**Toyota Car Micro Services**
+
+http://52.14.104.9:9001
+http://52.14.104.9:9002
+
+**Volvo Car Micro Services**
+
+http://52.14.104.9:9101/
+http://52.14.104.9:9002
+
