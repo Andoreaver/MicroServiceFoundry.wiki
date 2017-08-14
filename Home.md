@@ -10,11 +10,11 @@ Each Foundry branch will have its own source code repository separate from the F
 
 **Toyota Car Micro Services**
 
-http://52.14.104.9:9001
-http://52.14.104.9:9002
+1. http://52.14.104.9:9001
+2. http://52.14.104.9:9002
 
 **Volvo Car Micro Services**
 
-http://52.14.104.9:9101/
-http://52.14.104.9:9002
+1. http://52.14.104.9:9101/
+2. http://52.14.104.9:9002
 
