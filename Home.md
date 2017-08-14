@@ -32,6 +32,23 @@ Each Foundry branch will have its own source code repository separate from the F
 
 **Volvo Car Micro Services**
 
+> {
+  "Services": [
+    {
+      "id": 1,
+      "name": "cars",
+      "port": 9101,
+      "data": { "vehicles": [ "XC60", "S60", "S40" ] }
+    },
+    {
+      "id": 2,
+      "name": "exterior",
+      "port": 9102,
+      "data": { "colors": [ "White", "Silver", "Black" ] }
+    }
+  ]
+}
+
 1. http://52.14.104.9:9101/
 2. http://52.14.104.9:9002
 
