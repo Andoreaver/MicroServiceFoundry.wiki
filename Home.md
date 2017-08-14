@@ -10,6 +10,23 @@ Each Foundry branch will have its own source code repository separate from the F
 
 **Toyota Car Micro Services**
 
+> {
+  "Services": [
+    {
+      "id": 1,
+      "name": "cars",
+      "port": 9001,
+      "data": { "vehicles": [ "Rav4", "4Runner", "Sequoia" ] }
+    },
+    {
+      "id": 2,
+      "name": "exterior",
+      "port": 9002,
+      "data": { "colors": [ "Red", "Green", "Blue" ] }
+    }
+  ]
+}
+
 1. http://52.14.104.9:9001
 2. http://52.14.104.9:9002
 
