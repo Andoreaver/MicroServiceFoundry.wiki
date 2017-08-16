@@ -10,7 +10,7 @@ Each Foundry branch will have its own source code repository separate from the F
 
 The following msdl are simple examples of micro-services where each commit to a branch in the Foundry Repository will generate a rest endpoint in near real time:
 
-**Toyota Car Micro Services**
+**Toyota Car Micro Services** (msdl)
 
 > {
   "Services": [
@@ -32,7 +32,7 @@ The following msdl are simple examples of micro-services where each commit to a 
 1. http://52.14.104.9:9001
 2. http://52.14.104.9:9002
 
-**Volvo Car Micro Services**
+**Volvo Car Micro Services** (msdl)
 
 > {
   "Services": [
