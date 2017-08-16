@@ -8,7 +8,7 @@ Candidate Architectures could leverage the msdl for an on demand elastic private
 
 Each Foundry branch will have its own source code repository separate from the Foundry Repository to separately test and develop the micro service definition language file before you commit the msdl.json to the Foundry branch.
 
-The following are simple examples of micro-services where each commit to a branch in the Foundry Repository will generate a rest endpoint in near real time.
+The following msdl are simple examples of micro-services where each commit to a branch in the Foundry Repository will generate a rest endpoint in near real time:
 
 **Toyota Car Micro Services**
 
