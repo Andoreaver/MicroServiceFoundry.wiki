@@ -56,6 +56,8 @@ The following msdl are simple examples of micro-services where each commit to a 
 
 **Jenkins Build Pipelines**
 
+Each build pipeline for a tenant will manage the build and post deployment process and invoke a PM2 Start or Restart process that instantiates a rest endpoint after a msdl commit to a Foundry Branch.
+
 ![Jenkins Dashboard](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/Jenkins.png)
 
 ![Jenkins Build Console Log](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/build.png)
