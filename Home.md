@@ -64,4 +64,4 @@ Every Tenant will have their own pipeline and it's own build and post deployment
 
 **Other Potential Use Cases**
 
-Ingestion framework based on multi-tenant data architecture could be used for any type of data lake or ETL process.
+In the future, this could potentially be used in an Ingestion framework based on multi-tenant data architecture could be used for any type of data lake or ELT processes.
