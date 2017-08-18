@@ -61,3 +61,7 @@ Every Tenant will have their own pipeline and it's own build and post deployment
 ![Jenkins Dashboard](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/Jenkins.png)
 
 ![Jenkins Build Console Log](https://github.com/Andoreaver/MicroServiceFoundry/blob/master/build.png)
+
+**Other Potential Use Cases**
+
+Ingestion framework based on multi-tenant data architecture could be used for any type of data lake or ETL process.
