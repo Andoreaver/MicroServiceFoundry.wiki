@@ -66,4 +66,4 @@ Every Tenant will have their own pipeline and it's own build and post deployment
 
 **Other Potential Use Cases**
 
-In the future, this could potentially be used in an Ingestion Framework based on multi-tenant data architecture including uses to support any type of data lake, enterprise data hub or ELT processes. You could use a Ingestion Description Language based on json format to execute data provisioning.
+In the future, this could potentially be used in an Ingestion Framework based on multi-tenant data architecture including uses to support any type of data lake, enterprise data hub or ELT processes. In theory, one could use a Ingestion Description Language based on json format to execute data provisioning.
