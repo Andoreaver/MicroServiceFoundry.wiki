@@ -66,4 +66,4 @@ Every Tenant will have their own pipeline and it's own build and post deployment
 
 **Other Potential Use Cases**
 
-In the future, this could potentially be used in an Ingestion framework based on multi-tenant data architecture could be used for any type of data lake, enterprise data hub or ELT processes.
+In the future, this could potentially be used in an Ingestion framework based on multi-tenant data architecture including uses to support any type of data lake, enterprise data hub or ELT processes.
