@@ -6,7 +6,7 @@ Using a micro service definition language (msdl) in json format, a commit to a F
 
 In essence, one can make a provisioning request then on a successful call back, consume the endpoint in one single request flow without standing up any shared service platform.The elasticity and the dynamic nature of the micro-service provisioning creates an api that suports a robust semantic oriented architecture.
 
-Candidate Architectures could leverage the msdl for an on demand elastic private micro services where the life cycle is synchronized only to the application session where each service call is privately bound to the particular begin point for user only security access without the use of tokens based on header allowances that allows a dedicated private endpoint for the user or tenant only. In addition, the private dedicated service can be set to time out and or be based on events rules.
+Candidate Architectures could leverage the msdl for an on demand elastic private micro services where the life cycle is synchronized only to the application session where each service call is privately bound to the particular begin point for user only security access without the use of tokens based on header allowances that allows a dedicated private endpoint for the user or tenant only. In addition, the private dedicated service can be set to time out and or be based on event rules.
 
 Each Foundry branch will have its own source code repository separate from the Foundry Repository to separately test and develop the micro service definition language file before you commit the msdl.json to the Foundry branch based on multi-tenant architecture.
 
