@@ -4,7 +4,7 @@ MicroServiceFounry is a declarative private elastic service using NodeJS and Jen
 
 Using a micro service definition language (msdl) in json format, a commit to a Foundry Branch within the Repository will execute a Jenkins Build Pipeline that will deploy multiple services during the post build task process and invoke a PM2 (Advanced Node Process Manager) start/restart execution daemon where you can access a REST endpoint on demand using the particular port you have requested within the declaration without any code commits in the tenant source code repository.
 
-In essence, one can make a provisioning request then on a successful call back, consume the endpoint in one single request flow without standing up any shared service platform.The elasticity and the dynamic nature of the micro-service provisioning creates an api that suports a robust semantic oriented architecture.
+In essence, one can make a provisioning request then on a successful call back, consume the endpoint in one single request flow without standing up any shared service platform.The elasticity and the dynamic nature of the micro-service provisioning creates an api that can support a robust semantic oriented architecture.
 
 Candidate Architectures could leverage the msdl for an on demand elastic private micro services where the life cycle is synchronized only to the application session where each service call is privately bound to the particular begin point for user only security access without the use of tokens based on header allowances that allows a dedicated private endpoint for the user or tenant only. In addition, the private dedicated service can be set to time out and or be based on event rules.
 
