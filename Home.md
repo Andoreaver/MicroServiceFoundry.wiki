@@ -1,6 +1,4 @@
-Welcome to the MicroServiceFoundry wiki!
-
-MicroServiceFounry is a declarative private elastic service using NodeJS and Jenkins that supports Micro-Service Provisioning Architecture in any cloud environment (Azure, AWS) or a on premise environment. It can dynamically create snap-dedicated endpoint for the user or tenant without the overhead of managing shared services. Private Elastic Snap Micro-Services can be set on time outs or events to minimize any potential vulnerabilities.
+MicroServiceFoundry is a declarative private elastic service using NodeJS and Jenkins that supports Micro-Service Provisioning Architecture in any cloud environment (Azure, AWS) or a on premise environment. It can dynamically create snap-dedicated endpoint for the user or tenant without the overhead of managing shared services. Private Elastic Snap Micro-Services can be set on time outs or events to minimize any potential vulnerabilities.
 
 Using a micro service definition language (msdl) in json format, a commit to a Foundry Branch within the Repository will execute a Jenkins Build Pipeline that will deploy multiple services during the post build task process and invoke a PM2 (Advanced Node Process Manager) start/restart execution daemon where you can access a REST endpoint on demand using the particular port you have requested within the declaration without any code commits in the tenant source code repository. 
 
